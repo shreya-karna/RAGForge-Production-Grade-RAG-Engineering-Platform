@@ -1,0 +1,17 @@
+services:
+  ragforge:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: sqlite:////data/ragforge.db
+    volumes:
+      - ragforge_data:/data
+    restart: unless-stopped
+volumes:
+  ragforge_data:

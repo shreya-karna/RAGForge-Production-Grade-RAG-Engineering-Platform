@@ -1,0 +1,4 @@
+{"question":"What does hybrid retrieval combine?","reference":"Dense semantic retrieval and BM25 keyword retrieval.","evidence_terms":["dense","BM25"]}
+{"question":"How does reciprocal rank fusion work?","reference":"It combines ranked result lists using reciprocal rank contributions.","evidence_terms":["rank","fusion"]}
+{"question":"What file types can be ingested?","reference":"PDF, DOCX, TXT, and Markdown.","evidence_terms":["pdf","docx","txt","markdown"]}
+{"question":"What should the system do when evidence is missing?","reference":"Abstain and state that there is not enough evidence.","evidence_terms":["enough evidence"]}
